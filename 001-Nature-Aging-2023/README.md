@@ -15,7 +15,7 @@ Extended Data Figure 2c.
 
 Original source file:
 
-43587_2023_519_MOESM11_ESM.xlsx
+[43587_2023_519_MOESM11_ESM.xlsx](https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-023-00519-6/MediaObjects/43587_2023_519_MOESM11_ESM.xlsx)
 
 The investigation concerns individual fluorescence intensity values distributed across 15 patient columns.
 
